@@ -1,4 +1,4 @@
-## 1.2.7
+## 1.2.8
 
 - Initial release
 - Full API support for File Size Formatter API
